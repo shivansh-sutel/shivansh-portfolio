@@ -1,0 +1,300 @@
+{
+  "hero": {
+    "eyebrow": "Computer Science & Engineering · Agra, India",
+    "headline": "Building ideas into technology.",
+    "lead": "I'm Shivansh Sutel — an aspiring Software Engineer exploring AI/ML, IoT, Robotics and modern software development. I enjoy turning curiosity into practical projects.",
+    "focus": "AI / ML · Software Development",
+    "focusDescription": "Learning, building, experimenting.",
+    "stats": [
+      {
+        "value": "04",
+        "label": "Featured projects"
+      },
+      {
+        "value": "05",
+        "label": "Credentials received"
+      },
+      {
+        "value": "2029",
+        "label": "Expected graduation"
+      }
+    ]
+  },
+  "about": {
+    "heading": "Curious by nature. Engineer in progress.",
+    "subtitle": "Focused on continuous learning, practical implementation and building useful technology.",
+    "paragraphs": [
+      "I'm Shivansh Sutel, a Computer Science and Engineering student passionate about software development, Artificial Intelligence, Machine Learning, Internet of Things and Robotics.",
+      "My technical journey includes specialized IoT and Robotics training and internship experience through Tripple One Solution. I'm currently pursuing AI/ML training through Samsung Innovation Campus to strengthen my understanding of intelligent systems and emerging technologies.",
+      "I enjoy exploring new technologies, developing projects and transforming theoretical knowledge into practical applications. My long-term ambition is to become a skilled Software Engineer and contribute to meaningful technological innovations."
+    ],
+    "facts": [
+      {
+        "label": "Degree",
+        "value": "B.E. Computer Science"
+      },
+      {
+        "label": "Institute",
+        "value": "IET, Khandari, Agra"
+      },
+      {
+        "label": "Graduation",
+        "value": "Expected 2029"
+      },
+      {
+        "label": "Interests",
+        "value": "AI/ML · IoT · Robotics"
+      }
+    ]
+  },
+  "skills": {
+    "subtitle": "A growing technical foundation across programming, computer science and connected technologies.",
+    "groups": [
+      {
+        "title": "Programming",
+        "items": [
+          "C",
+          "Python",
+          "JavaScript",
+          "HTML"
+        ]
+      },
+      {
+        "title": "Technical domains",
+        "items": [
+          "Artificial Intelligence",
+          "Machine Learning",
+          "IoT",
+          "Robotics",
+          "Web Development",
+          "Mobile Apps"
+        ]
+      },
+      {
+        "title": "CS fundamentals",
+        "items": [
+          "Data Structures",
+          "Algorithms",
+          "DBMS",
+          "Software Engineering",
+          "Problem-solving"
+        ]
+      },
+      {
+        "title": "Tools & platforms",
+        "items": [
+          "Wokwi",
+          "ThingSpeak",
+          "MIT App Inventor",
+          "Hugging Face Spaces"
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "symbol": "⌁",
+      "category": "Internet of Things",
+      "title": "IoT-Based Wi-Fi Signal Strength Monitoring System",
+      "description": "Virtual IoT system using ESP32 simulation to measure Wi-Fi signal strength and transmit collected data to ThingSpeak for cloud monitoring and visualization.",
+      "tags": [
+        "ESP32",
+        "Wokwi",
+        "ThingSpeak"
+      ],
+      "links": [
+        {
+          "label": "Wokwi ↗",
+          "url": "https://wokwi.com/"
+        },
+        {
+          "label": "ThingSpeak ↗",
+          "url": "https://thingspeak.com/"
+        }
+      ]
+    },
+    {
+      "symbol": "✳",
+      "category": "Web development",
+      "title": "Personal Branding Website",
+      "description": "A professional digital identity showcasing personal information, education, skills, certifications, achievements and projects.",
+      "tags": [
+        "Web Development",
+        "Personal Portfolio"
+      ],
+      "links": [
+        {
+          "label": "Live website ↗",
+          "url": "https://rococo-gumption-f4b95d.netlify.app"
+        }
+      ]
+    },
+    {
+      "symbol": "▦",
+      "category": "AI / Application",
+      "title": "SIC Mobile Recommender",
+      "description": "Interactive mobile recommender mini project hosted on Hugging Face Spaces, demonstrating a practical application-development experience.",
+      "tags": [
+        "Hugging Face Spaces",
+        "Mobile Application"
+      ],
+      "links": [
+        {
+          "label": "Open project ↗",
+          "url": "https://huggingface.co/spaces/shiv1018/sic-mobile-recommender"
+        }
+      ]
+    },
+    {
+      "symbol": "＋",
+      "category": "Academic · Upcoming",
+      "title": "Major Project",
+      "description": "A major academic project planned as part of the Computer Science and Engineering curriculum. Details will be added after development.",
+      "tags": [
+        "Coming soon"
+      ],
+      "links": []
+    }
+  ],
+  "education": [
+    {
+      "date": "CLASS X",
+      "title": "St. Francis Convent School",
+      "description": "Shastri Puram, Agra, Uttar Pradesh"
+    },
+    {
+      "date": "CLASS XII",
+      "title": "Gayatri Public School",
+      "description": "Shastri Puram, Agra, Uttar Pradesh"
+    },
+    {
+      "date": "2025 — 2029",
+      "title": "Bachelor of Engineering · Computer Science & Engineering",
+      "description": "Institute of Engineering and Technology (IET), Khandari, Agra · Expected graduation 2029"
+    }
+  ],
+  "experience": [
+    {
+      "date": "05 SEP — 05 OCT 2026",
+      "title": "IoT & Robotics Training · Tripple One Solution",
+      "description": "Specialized training in Internet of Things and Robotics, with practical learning and project-based exposure."
+    },
+    {
+      "date": "05 OCT — 05 NOV 2026",
+      "title": "IoT & Robotics Internship · Tripple One Solution",
+      "description": "Practical internship experience in IoT and Robotics."
+    },
+    {
+      "date": "ONGOING",
+      "title": "Artificial Intelligence & Machine Learning · Samsung Innovation Campus",
+      "description": "Ongoing training to strengthen understanding of intelligent systems. Certification expected after successful course completion."
+    }
+  ],
+  "certifications": [
+    {
+      "icon": "✧",
+      "title": "IoT & Robotics Training Certificate",
+      "issuer": "Tripple One Solution",
+      "status": "RECEIVED · FILE TO BE ADDED",
+      "file": ""
+    },
+    {
+      "icon": "⌘",
+      "title": "IoT & Robotics Internship Certificate",
+      "issuer": "Tripple One Solution",
+      "status": "RECEIVED · FILE TO BE ADDED",
+      "file": ""
+    },
+    {
+      "icon": "★",
+      "title": "Certificate of Excellence",
+      "issuer": "Tripple One Solution",
+      "status": "RECEIVED · FILE TO BE ADDED",
+      "file": ""
+    },
+    {
+      "icon": "✉",
+      "title": "Letter of Recommendation",
+      "issuer": "Tripple One Solution",
+      "status": "RECEIVED · FILE TO BE ADDED",
+      "file": ""
+    },
+    {
+      "icon": "🏆",
+      "title": "Campus Crew Quizzes – Certificate of Excellence",
+      "issuer": "Campus Crew",
+      "status": "RECEIVED · FILE TO BE ADDED",
+      "file": ""
+    },
+    {
+      "icon": "✦",
+      "title": "Campus Crew Student Ambassador Certificate",
+      "issuer": "Campus Crew · Ambassadorship",
+      "status": "RECEIVED · FILE TO BE ADDED",
+      "file": ""
+    },
+    {
+      "icon": "◌",
+      "title": "Artificial Intelligence & Machine Learning",
+      "issuer": "Samsung Innovation Campus",
+      "status": "ONGOING · CERTIFICATE PENDING",
+      "file": ""
+    }
+  ],
+  "milestones": [
+    {
+      "date": "FOUNDATION",
+      "title": "School education · Class X and XII",
+      "description": "Academic foundation at St. Francis Convent School and Gayatri Public School, Agra."
+    },
+    {
+      "date": "ENGINEERING",
+      "title": "Started Computer Science & Engineering",
+      "description": "Beginning programming and computer science fundamentals at IET, Khandari."
+    },
+    {
+      "date": "IOT & ROBOTICS",
+      "title": "Training, internship and recognition",
+      "description": "IoT & Robotics training and internship, Certificate of Excellence and Letter of Recommendation from Tripple One Solution."
+    },
+    {
+      "date": "BUILDING",
+      "title": "Personal Branding Website & SIC Mobile Recommender",
+      "description": "Developing a digital portfolio and an interactive mobile recommender mini project."
+    }
+  ],
+  "goals": {
+    "title": "The goal: build technology that matters.",
+    "body": "My objective is to develop strong technical expertise, gain practical industry experience and contribute to innovative software and technology solutions. I aim to continuously improve my programming, problem-solving and development skills while exploring Software Engineering, Artificial Intelligence, Machine Learning and emerging technologies."
+  },
+  "contact": {
+    "subtitle": "For opportunities, collaboration or a conversation about technology, feel free to reach out.",
+    "items": [
+      {
+        "label": "Email",
+        "value": "sutelraghav666@gmail.com ↗",
+        "url": "mailto:sutelraghav666@gmail.com"
+      },
+      {
+        "label": "LinkedIn",
+        "value": "Open LinkedIn profile ↗",
+        "url": "https://www.linkedin.com/in/shivansh-sutel-39b589358"
+      },
+      {
+        "label": "AWS Builder Profile",
+        "value": "Open AWS Builder Profile ↗",
+        "url": "https://builder.aws.com/community/@shivanshsutel"
+      },
+      {
+        "label": "GitHub",
+        "value": "Open GitHub profile ↗",
+        "url": "https://github.com/shivansh-sutel"
+      },
+      {
+        "label": "Location",
+        "value": "Agra, Uttar Pradesh, India",
+        "url": ""
+      }
+    ]
+  }
+}
