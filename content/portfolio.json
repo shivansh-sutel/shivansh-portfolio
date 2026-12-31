@@ -195,14 +195,14 @@
       "icon": "✧",
       "title": "IoT & Robotics Training Certificate",
       "issuer": "Tripple One Solution",
-      "status": "RECEIVED · FILE TO BE ADDED",
-      "file": ""
+      "status": "Received ",
+      "file": "/media/certificates/certificate-cert-c8762dec-7e18-444c.png"
     },
     {
       "icon": "⌘",
       "title": "IoT & Robotics Internship Certificate",
       "issuer": "Tripple One Solution",
-      "status": "RECEIVED · FILE TO BE ADDED",
+      "status": "RECEIVED · ",
       "file": ""
     },
     {
@@ -286,14 +286,14 @@
         "url": "https://builder.aws.com/community/@shivanshsutel"
       },
       {
-        "label": "GitHub",
-        "value": "Profile link to be added",
-        "url": ""
-      },
-      {
         "label": "Location",
         "value": "Agra, Uttar Pradesh, India",
         "url": ""
+      },
+      {
+        "label": "GitHub ",
+        "value": "Open GitHub Profile ",
+        "url": "https://github.com/shivansh-sutel?utm_source=chatgpt.com"
       }
     ]
   }
